@@ -1,0 +1,112 @@
+/* Reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: linear-gradient(135deg, #74ABE2, #5563DE);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #333;
+}
+
+.container {
+  background: #fff;
+  width: 350px;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+h1 {
+  margin-bottom: 1rem;
+  color: #5563DE;
+}
+
+/* Form styles */
+#weatherForm {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 1rem;
+}
+
+#cityInput {
+  flex: 1;
+  padding: 0.6rem;
+  border: 2px solid #5563DE;
+  border-right: none;
+  border-radius: 8px 0 0 8px;
+  outline: none;
+}
+
+button {
+  padding: 0.6rem 1rem;
+  background: #5563DE;
+  color: #fff;
+  border: none;
+  border-radius: 0 8px 8px 0;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background: #3742a5;
+}
+
+/* Weather Result */
+#weatherResult {
+  margin-top: 1rem;
+}
+
+#weatherResult img {
+  width: 80px;
+}
+
+#weatherResult h2 {
+  color: #333;
+  margin-bottom: 0.3rem;
+}
+
+#weatherResult p {
+  margin: 0.3rem 0;
+  font-size: 1rem;
+}
+
+strong {
+  font-size: 1.4rem;
+  color: #5563DE;
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+/* Animation for weather result content */
+.fade-in {
+  animation: fadeInContent 0.6s ease-in-out;
+}
+
+@keyframes fadeInContent {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
